@@ -1,5 +1,8 @@
 let countEl = document.getElementById("count-el"); // This object represents the counter value in the application
-let count = 0; // Sets initial number of passangers to 0
+let saveEl = document.getElementById("save-el"); // This object represents all the previous entries saved
+
+// Sets initial number of passangers to 0
+let count = 0; 
 
 /*
     This function increments the value of number of passengers avaliable
@@ -20,6 +23,8 @@ function increment() {
     This function saves the number of passengers
 */
 function save() {
+    // Adds saved entry to the web page
+    saveEl.innerText = saveEl.innerText + " - " + count
 
     // Logs the number of current passengers on the system to the console
     console.log("Number of passengers: " + count);

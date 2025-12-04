@@ -36,3 +36,8 @@ button {
     background: darkgreen;
 }
 
+div#saved-number {
+    background-color: aquamarine;
+    margin: 5px;
+    padding: 5px;
+}
