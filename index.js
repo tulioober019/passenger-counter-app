@@ -26,6 +26,10 @@ function save() {
     // Adds saved entry to the web page
     saveEl.innerText = saveEl.innerText + " - " + count
 
+    // Reset value to zero
+    saveEl.innerText = 0
+    count = 0
+
     // Logs the number of current passengers on the system to the console
     console.log("Number of passengers: " + count);
 }
